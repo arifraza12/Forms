@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><Form></Form></title>
+</head>
+<body>
+    <div>
+        <form action="form.php">
+
+            <h1>Contact Form </h1>
+            <label for="Name">Your name:</label>
+            <input type="text" id="name" name="name" placeholder="Your name here" size="20"  minlength="5" maxlength="20">
+            <br><br>
+            <label for="F.name">Father's name:</label>
+            <input type="text" name="F.name" id="F.name" placeholder="Your Father's name">
+            <br><br>
+            <label for="Age">Your Age:</label>
+            <input type="number" min="18" max="40" id="Age" name="Age" value="25"> <hr>
+
+            <h3>Select class section</h3>
+            <input type="radio" id="sec1" name="section" value="A" checked>
+            <label for="sec1">A</label>
+            <br>
+             <input type="radio" id="sec2" name="section" value="B">
+            <label  for="sec2">B</label> 
+            <br>
+             <input type="radio" id="sec3" name="section" value="C">
+            <label for="sec3">C</label>
+            <br>
+             <input type="radio" id="sec4" name="section" value="D">
+            <label for="sec4">D</label> <hr>
+              
+            <h3> Select Your Hobbies</h3>
+            <input type="checkbox" name="Hob" id="hob1" value="Gardening"> 
+             <label for="hob1">Gardening</label>
+             <br>
+            <input type="checkbox" name="Hob" id="hob2" value="Reading" checked>
+            <label for="hob1">Reading</label>
+            <br>
+            <input type="checkbox" name="Hob" id="hob3" value="Music">
+            <label for="hob1">Music</label>
+            <br>
+            <input type="checkbox" name="Hob" id="hob4" value="surfing">
+            <label for="hob1">Surfing</label>
+            <br>
+        </form>
+    </div>
+</body>
+</html>
